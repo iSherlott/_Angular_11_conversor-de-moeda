@@ -1,28 +1,13 @@
-# ConversorDeMoedas
+# Conversor de moedas em Angular
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 11.2.1.
+Exercício de conversão de moedas para praticar entrada de dados e apresentação do resultado.
 
-## Development server
+## Ambiente original
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The app will automatically reload if you change any of the source files.
+O [manifesto](package.json) usa Angular **11.2.x** e TypeScript. Os scripts versionados incluem `npm start` para o servidor de desenvolvimento e `npm run build` para empacotar a aplicação. Não executei o projeto nem validei esses comandos em uma versão atual do Node.
 
-## Code scaffolding
+Criado no GitHub em **05/05/2021**. Material de estudo legado: o [Angular 11 está fora de suporte](https://angular.dev/reference/versions). Preserve o ambiente original para reprodução histórica; não use este exemplo como base de produção sem migrar as dependências.
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+## Reutilização do código
 
-## Build
-
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory. Use the `--prod` flag for a production build.
-
-## Running unit tests
-
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
-
-## Running end-to-end tests
-
-Run `ng e2e` to execute the end-to-end tests via [Protractor](http://www.protractortest.org/).
-
-## Further help
-
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
-"# _Angular_11_conversor-de-moeda" 
+Código disponível para consulta pública. Para reutilizar, modificar ou redistribuir código de autoria do mantenedor, solicite autorização prévia por e-mail a [iSherlott](https://github.com/iSherlott). Aplicam-se as condições confirmadas por escrito. Materiais de terceiros mantêm suas próprias licenças.
